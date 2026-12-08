@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research, Nadar Allwyn</title>
+<meta name="claude:search" content="Research page of a battery materials researcher: six research themes and selected studies on high-entropy alloys, doped carbons, layered hydroxides and sodium-ion cathodes, each with a graphical abstract and paper link.">
+<meta name="description" content="Nadar Allwyn, researcher in electrochemical energy storage at CSIR-CECRI, India: aqueous zinc batteries, electrode materials, sodium-ion cathodes and supercapacitors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE a researcher's homepage: calm, exact, confident
+   IDEA a journal issue: cover band, contents, articles with figures, reference list
+   PICTURE a layered-hydroxide lattice behind a formal profile header
+   COLOUR white ground, ink, deep navy cover and contact bands, teal for electrochemistry
+   TYPE Spectral for headings and figures, Inter for text
+   LAYOUT navy cover with portrait and text, cell and figures below it; then content sections; stacks under 640px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c131e);--ink:light-dark(#141a22,#e6ebf2);--soft:light-dark(#566170,#a3aebb);--line:light-dark(#dfe5ec,#243146);--navy:#142f55;--navy2:#0f2645;--teal:light-dark(#0e7c86,#45bcc7);--panel:light-dark(#f2f6f9,#131e2e);--mint:#8fe0e7}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,42px)}
+h3{font-size:21px}
+a{color:var(--teal)}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(44px,6vw,84px)}
+.lead{color:var(--soft);max-width:66ch;margin:12px 0 0;font-size:17px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;background:transparent;font-family:inherit;cursor:pointer}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:9;background:var(--navy2);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px}
+nav .brand{font-family:Spectral,serif;font-size:21px;font-weight:600;color:#fff;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;gap:2px 20px;flex-wrap:wrap}
+nav .links a{color:#d3dde9;text-decoration:none;font-size:15px;padding:10px 0}
+nav .links a:hover,nav .links a[aria-current=page]{color:var(--mint)}
+nav .links a[aria-current=page]{box-shadow:inset 0 -2px 0 var(--mint)}
+@media(max-width:860px){nav .wrap{flex-wrap:wrap;gap:0}nav .brand{padding-top:10px}nav .links{width:100%;overflow-x:auto;flex-wrap:nowrap;gap:18px;scrollbar-width:none}nav .links a{flex:none}}
+</style>
+<nav><div class="wrap"><a class="brand" href="index.html">Nadar Allwyn</a><div class="links"><a href="index.html">Home</a><a href="about.html">About</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="activities.html">Activities</a><a href="contact.html">Contact</a></div></div></nav>
+<style>
+.ph{background:var(--navy);color:#e8eef6;position:relative;overflow:hidden}
+.ph .lat{position:absolute;inset:0;width:100%;height:100%;opacity:.13;pointer-events:none}
+.ph .wrap{position:relative;padding-block:clamp(36px,5vw,60px)}
+.ph h1{font-size:clamp(36px,4.8vw,54px);color:#fff}
+.ph p{margin:12px 0 0;max-width:62ch;color:#cdd8e6;font-size:17px}
+</style>
+<header class="ph"><svg class="lat" aria-hidden="true"><defs><pattern id="hx" width="56" height="48.5" patternUnits="userSpaceOnUse"><path d="M14 0h28l14 24.25-14 24.25H14L0 24.25z" fill="none" stroke="#8fe0e7" stroke-width="1"/><circle cx="14" cy="0" r="2.4" fill="#8fe0e7"/><circle cx="42" cy="0" r="2.4" fill="#8fe0e7"/><circle cx="56" cy="24.25" r="2.4" fill="#8fe0e7"/><circle cx="0" cy="24.25" r="2.4" fill="#8fe0e7"/></pattern><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".6" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient><mask id="mk"><rect width="100%" height="100%" fill="url(#fade)"/></mask></defs><rect width="100%" height="100%" fill="url(#hx)" mask="url(#mk)"/></svg><div class="wrap"><h1>Research</h1><p>Electrode materials and interfaces for aqueous zinc batteries, sodium-ion cathodes and capacitors.</p></div></header>
+<style>
+.themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+.tc{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:24px 22px 22px;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,transform .2s}
+.tc:hover{border-color:var(--teal);transform:translateY(-2px)}
+.tc .ic{width:52px;height:52px;border-radius:12px;background:color-mix(in srgb,var(--teal) 14%,transparent);display:flex;align-items:center;justify-content:center}
+.tc .ic svg{width:30px;height:30px}
+.tc h3{font-size:20px;line-height:1.2}
+.tc p{margin:0;color:var(--soft);font-size:15.5px}
+.tc ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.tc li{font-size:13.5px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--ink)}
+@media(max-width:600px){.themes{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.themes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="research" style="background:var(--panel)">
+  <div class="wrap">
+    <h2>Research themes</h2>
+    <p class="lead">Battery chemistries differ mainly in their electrolyte and interfaces, while the materials questions, how a phase forms, how it couples to its support and how it changes in operation, are shared. My work follows these questions across several systems.</p>
+    <div class="themes">
+      <article class="tc"><div class="ic"><svg viewBox="0 0 30 30" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="15" r="6"/><circle cx="20" cy="15" r="6"/></svg></div><h3>Air electrodes for zinc-air batteries</h3><p>Bifunctional oxygen electrocatalysts, from M-N-C carbons to supported metal, hydroxide and high-entropy alloy phases, evaluated in full cells at deep discharge.</p><ul><li>ORR and OER</li><li>Zinc-air cells</li><li>Deep discharge</li></ul></article>
+      <article class="tc"><div class="ic"><svg viewBox="0 0 30 30" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="6" width="14" height="20" rx="2"/><path d="M12 3h6M16 11l-3 5h4l-3 5"/></svg></div><h3>Zinc-ion and zinc-sulfur batteries</h3><p>Vanadate cathodes, zinc-ion capacitor electrodes, zinc-sulfur cathodes and artificial interfaces that regulate zinc deposition at the anode.</p><ul><li>Vanadate cathodes</li><li>Zinc anode interfaces</li><li>Zinc-sulfur</li></ul></article>
+      <article class="tc"><div class="ic"><svg viewBox="0 0 30 30" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.5"/><circle cx="22" cy="8" r="2.5"/><circle cx="15" cy="15" r="2.5"/><circle cx="8" cy="22" r="2.5"/><circle cx="22" cy="22" r="2.5"/><path d="M10 10l3 3M20 10l-3 3M10 20l3-3M20 20l-3-3"/></svg></div><h3>Materials chemistry and synthesis</h3><p>Metal-organic frameworks, covalent organic polymers and their derived carbons, layered double hydroxides, heteroatom-doped carbons and high-entropy alloys, by electrochemical, solvothermal and supercritical routes.</p><ul><li>MOFs</li><li>Covalent organic polymers</li><li>LDHs</li><li>High-entropy alloys</li></ul></article>
+      <article class="tc"><div class="ic"><svg viewBox="0 0 30 30" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3l10 6v12l-10 6-10-6V9z"/><path d="M15 3v24M5 9l20 12M25 9L5 21"/></svg></div><h3>Sodium-ion cathodes</h3><p>Structural evolution of substituted NASICON cathodes followed by operando X-ray diffraction with Rietveld refinement.</p><ul><li>NASICON</li><li>Operando XRD</li></ul></article>
+      <article class="tc"><div class="ic"><svg viewBox="0 0 30 30" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15h8M19 15h8M11 7v16M19 7v16"/></svg></div><h3>Supercapacitors and hybrid capacitors</h3><p>Bio-derived activated carbons scaled into cylindrical cells and a 12 V module, and MOF-derived anodes for hybrid ion capacitors.</p><ul><li>Bio-derived carbons</li><li>Cylindrical cells</li><li>Hybrid capacitors</li></ul></article>
+      <article class="tc"><div class="ic"><svg viewBox="0 0 30 30" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20c4 0 4-10 8-10s4 12 8 12 4-8 8-8"/><circle cx="24" cy="7" r="3"/></svg></div><h3>Operando and in situ analysis</h3><p>Operando XRD, operando Raman with collaborators, and in situ impedance resolved by the distribution of relaxation times.</p><ul><li>Operando Raman</li><li>In situ EIS and DRT</li></ul></article>
+    </div>
+  </div>
+</section><style>
+.feat{background:var(--panel)}
+.studies{display:grid;gap:24px;margin-top:30px}
+.st{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(18px,3vw,44px);align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:clamp(16px,2.4vw,30px)}
+.st:nth-child(even) .pic{order:2}
+.st .pic{background:#fff;border-radius:6px;padding:8px;border:1px solid #e6ebf0}
+.st .pic img{margin:0 auto;max-height:340px;object-fit:contain}
+.st .j{color:var(--teal);font-weight:600;font-size:14.5px;margin:0 0 6px}
+.st p{margin:10px 0 0}
+.nums{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.nums span{font-size:14px;padding:5px 10px;border-radius:4px;background:var(--panel);border:1px solid var(--line);white-space:nowrap}
+.st a.doi{display:inline-block;margin-top:14px;font-size:14.5px;font-weight:500}
+.st.textonly{grid-template-columns:minmax(0,1fr)}
+@media(max-width:780px){.st{grid-template-columns:minmax(0,1fr)}.st:nth-child(even) .pic{order:0}}
+</style>
+<section class="band feat" id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="lead">Representative studies from my doctoral research.</p>
+    <div class="studies">
+      <article class="st"><div class="pic"><img src="ga3.jpg" alt="Graphical abstract: high-entropy alloy derived from a layered double hydroxide precursor for zinc-air batteries" loading="lazy"></div><div>
+        <p class="j">Small, 2026</p>
+        <h3>A high-entropy alloy made from a layered precursor</h3>
+        <p>A five-metal MnFeCoNiCu layered double hydroxide was reduced into a single-phase fcc alloy on N-doped carbon nanotubes. The atomically mixed precursor is what made the homogeneous alloy possible. The cells were cycled with 10 h steps, followed by post-mortem analysis of both electrodes.</p>
+        <a class="doi" href="https://doi.org/10.1002/smll.72949">Read the paper</a></div></article>
+      <article class="st"><div class="pic"><img src="ga2.jpg" alt="Graphical abstract: cobalt anchored on ionic-liquid-derived boron, fluorine and nitrogen doped carbon" loading="lazy"></div><div>
+        <p class="j">Journal of Materials Chemistry A, 2025</p>
+        <h3>One ionic liquid, three dopants and in situ nanotubes</h3>
+        <p>A single ionic-liquid precursor gave boron, fluorine and nitrogen doping together with in situ carbon nanotubes, and a cobalt macrocycle was anchored by π-π interaction. XPS showed how the doped support tunes the cobalt site, and operando Raman followed the oxygen intermediate with potential. Cells were cycled at 2 to 10 h per cycle.</p>
+        <a class="doi" href="https://doi.org/10.1039/D5TA00770D">Read the paper</a></div></article>
+      <article class="st"><div class="pic"><img src="ga1.jpg" alt="Graphical abstract: Fe/Co layered double hydroxide grown on cobalt-rich N-doped carbon" loading="lazy"></div><div>
+        <p class="j">ACS Applied Materials and Interfaces, 2024</p>
+        <h3>A layered hydroxide grown on a cobalt-rich carbon</h3>
+        <p>Fe/Co layered double hydroxide grown in situ on ZIF-67-derived Co/N-doped carbon. Microscopy, diffraction and XPS located each phase, and separate tests assigned oxygen evolution to the hydroxide and oxygen reduction to the cobalt-carbon.</p>
+        <a class="doi" href="https://doi.org/10.1021/acsami.3c19483">Read the paper</a></div></article>
+      <article class="st"><div class="pic"><img src="na_ga.jpg" alt="Graphical abstract: zinc-substituted NASICON cathodes for sodium-ion batteries" loading="lazy"></div><div>
+        <p class="j">Energy and Fuels, 2024</p>
+        <h3>Zinc-substituted NASICON cathodes for sodium-ion batteries</h3>
+        <p>Carbon-coated Na₄VMn₁₋ₓZnₓ(PO₄)₃ cathodes, in which zinc on the manganese site reduces polarization and stabilizes the framework, giving high-rate capability up to 50C and long cycle life. Operando X-ray diffraction revealed a highly reversible two-phase sodium storage mechanism during charge and discharge.</p>
+        <a class="doi" href="https://doi.org/10.1021/acs.energyfuels.4c02772">Read the paper</a></div></article>
+      <article class="st textonly"><div>
+        <p class="j">Manuscript under communication</p>
+        <h3>Copper and nickel sites in porous N-doped carbon</h3>
+        <p>Copper nanoparticles with trace nickel, dispersed in hierarchically porous N-doped carbon. Photoelectron spectroscopy of the electronic structure and operando Raman, with collaborators, separate the roles of copper and nickel in the two oxygen reactions. Full cells were cycled at 6 to 20 h per cycle, about 34 % zinc depth of discharge, with in situ impedance analysed by the distribution of relaxation times.</p></div></article>
+    </div>
+  </div>
+</section><style>
+.foot2{background:var(--navy2);color:#9fb0c4;font-size:14px}
+.foot2 .wrap{padding-block:22px;display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;align-items:center}
+.foot2 nav2{display:flex;flex-wrap:wrap;gap:6px 18px}
+.foot2 a{color:#cdd8e6;text-decoration:none}
+.foot2 a:hover{color:var(--mint)}
+</style>
+<footer class="foot2"><div class="wrap"><span>Nadar Allwyn, CSIR-CECRI, India. Updated December 2026.</span><span style="display:flex;flex-wrap:wrap;gap:6px 18px"><a href="index.html">Home</a><a href="about.html">About</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="activities.html">Activities</a><a href="contact.html">Contact</a></span></div></footer>
+<script>
+{
+const pubs=[
+[2026,"Entropy-engineered layered double hydroxide derived high-entropy alloy cathodes for zinc-air batteries under high depth-of-discharge","<b>Allwyn, N.</b>, Shalom, M. A., Maithreyan, V., Sathish, M.","Small","22, e72949","10.1002/smll.72949",1,"t_small26","High-entropy alloy|Layered double hydroxide|Zinc-air|Deep discharge"],
+[2026,"Self-sacrificial copper cluster-catalyzed oxygen reduction: a paradigm shift in zinc-air battery technology","Punniyamoorthy, M., <b>Allwyn, N.</b>, Ramamurthy, K., Kathiresan, M., Sathish, M.","Batteries and Supercaps","9, e202500588","10.1002/batt.202500588",0,"t_bs26","Covalent organic framework|Copper clusters|Oxygen reduction"],
+[2025,"Ionic-liquid-engineered, interfacial π-π-anchored, cobalt-dispersed and N-, F-, B-doped carbon matrix as an oxygen electrocatalyst for advanced zinc-air batteries","<b>Allwyn, N.</b>, Chandran, M. K. N., Maithreyan, V., Shalom, M. A., Sathish, M.","Journal of Materials Chemistry A","13, 13935-13950","10.1039/D5TA00770D",1,"t_jmca25","Ionic liquid|Heteroatom doping|Cobalt|Zinc-air"],
+[2025,"Engineering Co-Nx active centers via zinc-mediated coordination in hierarchically porous carbon for enhanced oxygen reduction reaction","Subramani, P., Kizhisseri, D. R., <b>Allwyn, N.</b>, Bhat, S. D., Sathish, M., Unni, S. M.","Advanced Sustainable Systems","9, e01134","10.1002/adsu.202501134",0,"t_ass25","Co-Nx sites|Porous carbon|Oxygen reduction"],
+[2025,"Synergizing energy storage: copper cobalt oxide integrated nitrogen-doped carbon spheres for advanced zinc-air batteries","Somasundharam, H. P., <b>Allwyn, N.</b>, Sathish, M., Senthil Kumar, S. M.","ACS Applied Energy Materials","8, 11688-11705","10.1021/acsaem.5c01862",0,"t_aem25","Copper cobalt oxide|N-doped carbon spheres|Zinc-air"],
+[2024,"In-situ nanoarchitectonics of Fe/Co LDH over cobalt-enriched N-doped carbon cookies as facile oxygen redox electrocatalysts for high-rate rechargeable zinc-air batteries","<b>Allwyn, N.</b>, Gokulnath, S., Sathish, M.","ACS Applied Materials and Interfaces","16, 20360-20374","10.1021/acsami.3c19483",1,"t_ami24","Layered double hydroxide|MOF-derived carbon|Zinc-air"],
+[2024,"Unlocking the potential of tailored hollow carbon spheres for high-performance zinc-air batteries","Somasundharam, H. P., <b>Allwyn, N.</b>, Sathish, M., Senthil Kumar, S. M.","Energy and Fuels","38, 23126-23139","10.1021/acs.energyfuels.4c04573",0,"t_ef24hcs","Hollow carbon spheres|Oxygen reduction|Zinc-air"],
+[2024,"Nanoarchitectonic approach to zinc-substituted NaSICON Na₄VMn₁₋ₓZnₓ(PO₄)₃/C as high-rate cathodes for sodium-ion batteries","Mukkattu Kuniyil, N. C., Robin, R., Gokulnath, S., <b>Allwyn, N.</b>, Sathish, M.","Energy and Fuels","38, 17026-17037","10.1021/acs.energyfuels.4c02772",0,"t_ef24na","NASICON|Sodium-ion|Operando XRD"],
+[2024,"The emerging heteroepitaxial NiSe₂/Nb₂C: a two-in-one bi-functional material architecture for electrocatalytic and supercapattery application","Arunkumar, M., Nasrin, K., <b>Allwyn, N.</b>, Kavinkumar, P., Sivashanmugam, A., Sathish, M.","Advanced Sustainable Systems","8, 2400088","10.1002/adsu.202400088",0,"t_ass24","MXene|NiSe2|Oxygen evolution|Supercapattery"],
+[2023,"Self-sacrificial templated nanoarchitectonics of nitrogen-doped carbon derived from viologen-based covalent triazine polymer: an oxygen reduction electrocatalyst in zinc-air batteries","<b>Allwyn, N.</b>, Ambrose, B., Kathiresan, M., Sathish, M.","ACS Applied Energy Materials","6, 11408-11419","10.1021/acsaem.3c02181",1,"t_aem23","Covalent triazine polymer|N-doped carbon|Oxygen reduction"]];
+const card=p=>`<article class="pc${p[6]?' fa':''}"><div class="tile"><div class="jn">${p[3]}</div>${p[7]?`<div class="im"><img src="${p[7]}.jpg" alt="Graphical abstract" loading="lazy"></div>`:`<div class="im none">${p[3]}</div>`}</div><div><div class="jl"><span>${p[3]}</span><span class="yb">${p[0]}</span>${p[6]?'<span class="fb">First author</span>':''}</div><h3>${p[1]}</h3><p class="au">${p[2]}</p><div class="vo"><i>${p[3]}</i>, ${p[4]}</div><div class="kw">${p[8].split('|').map(k=>`<span>${k}</span>`).join('')}</div><a class="vp" href="https://doi.org/${p[5]}">View paper</a></div></article>`;
+const list=document.getElementById('publist');
+if(list){
+const list=document.getElementById('publist'),q=document.getElementById('q');
+let f='all';
+const render=()=>{const t=q.value.trim().toLowerCase();const r=pubs.filter(p=>(f==='all'||(f==='first'?p[6]:String(p[0])===f))&&(!t||p[1].toLowerCase().includes(t)||p[3].toLowerCase().includes(t)));
+  if(!r.length){list.innerHTML='<p class="empty">No paper matches that search.</p>';return}
+  const ys=[...new Set(r.map(p=>p[0]))];
+  list.innerHTML=ys.map(y=>`<h3 class="yr">${y}</h3>`+r.filter(p=>p[0]===y).map(card).join('')).join('');};
+for(const b of document.querySelectorAll('.filt button')){b.addEventListener('click',()=>{f=b.dataset.f;for(const c of document.querySelectorAll('.filt button'))c.setAttribute('aria-pressed',String(c===b));render()})}
+q.addEventListener('input',render);render();
+}
+const rl=document.getElementById('recentlist');if(rl){rl.innerHTML=pubs.slice(0,3).map(card).join('')}
+
+for(const b of document.querySelectorAll('.cp')){b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.v);b.textContent='Copied'}catch(e){b.textContent='Select to copy'}setTimeout(()=>b.textContent='Copy',1800)})}
+
+
+}
+</script>
+</body>
+</html>
