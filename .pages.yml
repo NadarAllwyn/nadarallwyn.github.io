@@ -5,7 +5,7 @@ content:
   - name: news
     label: Latest news (home page)
     type: file
-    path: _data/news.yml
+    path: news.yml
     list: true
     fields:
       - { name: date, label: Date, type: string, description: "e.g. April 2027" }
@@ -13,7 +13,7 @@ content:
   - name: publications
     label: Publications
     type: file
-    path: _data/publications.yml
+    path: publications.yml
     list: true
     fields:
       - { name: year, label: Year, type: number }
@@ -28,7 +28,7 @@ content:
   - name: talks
     label: Talks and posters
     type: file
-    path: _data/talks.yml
+    path: talks.yml
     list: true
     fields:
       - { name: year, label: Year, type: number }
@@ -39,7 +39,7 @@ content:
   - name: awards
     label: Awards and honours
     type: file
-    path: _data/awards.yml
+    path: awards.yml
     list: true
     fields:
       - { name: year, label: Year, type: number }
@@ -48,7 +48,7 @@ content:
   - name: mentoring
     label: Mentoring and outreach
     type: file
-    path: _data/mentoring.yml
+    path: mentoring.yml
     list: true
     fields:
       - { name: label, label: Label, type: string }
@@ -56,7 +56,7 @@ content:
   - name: profile
     label: Status and summary
     type: file
-    path: _data/profile.yml
+    path: profile.yml
     fields:
       - { name: status, label: Current status (About page), type: text }
       - { name: contact_line, label: Availability line (Home and Contact pages), type: text }

@@ -1,4 +1,5 @@
 title: Nadar Allwyn
+data_dir: .
 exclude:
   - README.md
   - EDITING_GUIDE.md
