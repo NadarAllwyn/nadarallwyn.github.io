@@ -1,5 +1,15 @@
 title: Nadar Allwyn
+description: Ph.D. researcher in electrochemical energy storage at CSIR-CECRI, India
+url: https://nadarallwyn.github.io
 data_dir: .
+plugins:
+  - jekyll-sitemap
+# Paste the code from Google Search Console between the quotes below
+google_site_verification: ""
 exclude:
   - README.md
   - EDITING_GUIDE.md
+  - theme_warm.css
+  - theme_warm.js
+  - theme_hybrid.css
+  - theme_hybrid.js
