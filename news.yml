@@ -1,9 +1,15 @@
-# Latest news shown on the home page, newest first. Only the first five are shown.
 - date: January 2027
-  text: Upcoming oral presentation at the 12th India International Science Festival (IISF 2026), Pune, 11-14 January 2027.
+  text: >-
+    Upcoming oral presentation at the 12th India International Science Festival
+    (IISF 2026), Pune, 11-14 January 2027.
 - date: January 2027
-  text: Upcoming oral presentation at the Fourteenth International Symposium on Advances in Electrochemical Science and Technology (iSAEST-14), Puducherry, 6-8 January 2027.
-- date: April 2026
-  text: Best Oral Presentation Award at the Twenty-Fourth National Convention of Electrochemists (NCE-24).
+  text: >-
+    Upcoming oral presentation at the Fourteenth International Symposium on
+    Advances in Electrochemical Science and Technology (iSAEST-14), Puducherry,
+    6-8 January 2027.
+- date: April 2027
+  text: >-
+    Best Oral Presentation Award at the Twenty-Fourth National Convention of
+    Electrochemists (NCE-24).
 - date: September 2026
   text: Submitted my Ph.D. thesis at AcSIR, CSIR-CECRI.
