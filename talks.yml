@@ -1,0 +1,41 @@
+# Conference talks and posters, newest first. type is Oral, Poster or Invited. Leave award empty ('') if there was none.
+- year: 2026
+  type: Oral
+  title: Engineering multicomponent alloy-carbon interfaces through LDH precursors for efficient oxygen electrocatalysis
+  event: Twenty-Fourth National Convention of Electrochemists (NCE-24)
+  award: Best Oral Presentation Award
+- year: 2026
+  type: Poster
+  title: Entropy-engineered layered double hydroxide derived high-entropy alloy cathodes for zinc-air batteries
+  event: International Conference on Energy Conversion and Storage (IECS-2026), Indian Institute of Technology Madras, Chennai
+  award: Best Poster Presentation Award
+- year: 2025
+  type: Poster
+  title: Layered double hydroxide derived high-entropy alloy as a bifunctional oxygen electrocatalyst for zinc-air batteries
+  event: International Meeting of the Battery Research Society (IMBRS 25), Bengaluru
+  award: ''
+- year: 2024
+  type: Oral
+  title: Ionic-liquid-derived cobalt-infused ternary heteroatom-doped functional carbon for advanced zinc-air batteries
+  event: Thirteenth International Symposium on Advances in Electrochemical Science and Technology (iSAEST-13), Kovalam, Thiruvananthapuram, Kerala
+  award: ''
+- year: 2024
+  type: Poster
+  title: In situ grown Fe/Co LDH over cobalt-dispersed carbon cookies for rechargeable zinc-air batteries
+  event: Third International Conference on Advanced Nanomaterials for Energy, Environment and Healthcare Applications (ANEH-2024), GTN Group of Institutions, Dindigul
+  award: Best Poster Presentation Award
+- year: 2024
+  type: Poster
+  title: In situ grown Fe/Co LDH over cobalt-dispersed carbon cookies for rechargeable zinc-air batteries
+  event: 'National Conference on Sustainable Energy Conversion and Storage: Functional Materials, Systems and Applications (NCSECS-2024), Christ University, Bengaluru'
+  award: Best Poster Presentation Award
+- year: 2024
+  type: Oral
+  title: Viologen-based covalent triazine polymer derived N-doped porous carbon as an oxygen electrocatalyst in zinc-air batteries
+  event: Twenty-Third National Convention of Electrochemists (NCE-23), SRM Institute of Science and Technology, Kattankulathur, Chennai
+  award: ''
+- year: 2023
+  type: Poster
+  title: Electrically rechargeable zinc-air battery with MnO₂-based nanocomposites
+  event: International Conference on Energy Conversion and Storage (IECS-2023), Indian Institute of Technology Madras, Chennai
+  award: ''

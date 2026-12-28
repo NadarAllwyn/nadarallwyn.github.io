@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -85,7 +87,7 @@ nav .links a[aria-current=page]{box-shadow:inset 0 -2px 0 var(--mint)}
       <h3>Research interests</h3>
       <ul><li>Aqueous zinc batteries</li><li>Oxygen electrocatalysis for metal-air batteries</li><li>Electrode-electrolyte interfaces</li><li>Framework-derived, layered and high-entropy materials</li><li>Sodium-ion cathodes</li><li>Supercapacitors and hybrid capacitors</li><li>Operando and in situ characterization</li></ul>
       <h3>Current status</h3>
-      <p>Ph.D. thesis submitted September 2026; viva voce expected by the end of January 2027, available for a postdoctoral position thereafter.</p>
+      <p>{{ site.data.profile.status }}</p>
     </aside>
   </div>
 </section><style>
@@ -154,21 +156,11 @@ nav .links a[aria-current=page]{box-shadow:inset 0 -2px 0 var(--mint)}
 .foot2 a{color:#cdd8e6;text-decoration:none}
 .foot2 a:hover{color:var(--mint)}
 </style>
-<footer class="foot2"><div class="wrap"><span>Nadar Allwyn, CSIR-CECRI, India. Updated December 2026.</span><span style="display:flex;flex-wrap:wrap;gap:6px 18px"><a href="index.html">Home</a><a href="about.html">About</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="activities.html">Activities</a><a href="contact.html">Contact</a></span></div></footer>
+<footer class="foot2"><div class="wrap"><span>Nadar Allwyn, CSIR-CECRI, India. Updated {{ site.time | date: "%B %Y" }}.</span><span style="display:flex;flex-wrap:wrap;gap:6px 18px"><a href="index.html">Home</a><a href="about.html">About</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="activities.html">Activities</a><a href="contact.html">Contact</a></span></div></footer>
 <script>
 {
-const pubs=[
-[2026,"Entropy-engineered layered double hydroxide derived high-entropy alloy cathodes for zinc-air batteries under high depth-of-discharge","<b>Allwyn, N.</b>, Shalom, M. A., Maithreyan, V., Sathish, M.","Small","22, e72949","10.1002/smll.72949",1,"t_small26","High-entropy alloy|Layered double hydroxide|Zinc-air|Deep discharge"],
-[2026,"Self-sacrificial copper cluster-catalyzed oxygen reduction: a paradigm shift in zinc-air battery technology","Punniyamoorthy, M., <b>Allwyn, N.</b>, Ramamurthy, K., Kathiresan, M., Sathish, M.","Batteries and Supercaps","9, e202500588","10.1002/batt.202500588",0,"t_bs26","Covalent organic framework|Copper clusters|Oxygen reduction"],
-[2025,"Ionic-liquid-engineered, interfacial π-π-anchored, cobalt-dispersed and N-, F-, B-doped carbon matrix as an oxygen electrocatalyst for advanced zinc-air batteries","<b>Allwyn, N.</b>, Chandran, M. K. N., Maithreyan, V., Shalom, M. A., Sathish, M.","Journal of Materials Chemistry A","13, 13935-13950","10.1039/D5TA00770D",1,"t_jmca25","Ionic liquid|Heteroatom doping|Cobalt|Zinc-air"],
-[2025,"Engineering Co-Nx active centers via zinc-mediated coordination in hierarchically porous carbon for enhanced oxygen reduction reaction","Subramani, P., Kizhisseri, D. R., <b>Allwyn, N.</b>, Bhat, S. D., Sathish, M., Unni, S. M.","Advanced Sustainable Systems","9, e01134","10.1002/adsu.202501134",0,"t_ass25","Co-Nx sites|Porous carbon|Oxygen reduction"],
-[2025,"Synergizing energy storage: copper cobalt oxide integrated nitrogen-doped carbon spheres for advanced zinc-air batteries","Somasundharam, H. P., <b>Allwyn, N.</b>, Sathish, M., Senthil Kumar, S. M.","ACS Applied Energy Materials","8, 11688-11705","10.1021/acsaem.5c01862",0,"t_aem25","Copper cobalt oxide|N-doped carbon spheres|Zinc-air"],
-[2024,"In-situ nanoarchitectonics of Fe/Co LDH over cobalt-enriched N-doped carbon cookies as facile oxygen redox electrocatalysts for high-rate rechargeable zinc-air batteries","<b>Allwyn, N.</b>, Gokulnath, S., Sathish, M.","ACS Applied Materials and Interfaces","16, 20360-20374","10.1021/acsami.3c19483",1,"t_ami24","Layered double hydroxide|MOF-derived carbon|Zinc-air"],
-[2024,"Unlocking the potential of tailored hollow carbon spheres for high-performance zinc-air batteries","Somasundharam, H. P., <b>Allwyn, N.</b>, Sathish, M., Senthil Kumar, S. M.","Energy and Fuels","38, 23126-23139","10.1021/acs.energyfuels.4c04573",0,"t_ef24hcs","Hollow carbon spheres|Oxygen reduction|Zinc-air"],
-[2024,"Nanoarchitectonic approach to zinc-substituted NaSICON Na₄VMn₁₋ₓZnₓ(PO₄)₃/C as high-rate cathodes for sodium-ion batteries","Mukkattu Kuniyil, N. C., Robin, R., Gokulnath, S., <b>Allwyn, N.</b>, Sathish, M.","Energy and Fuels","38, 17026-17037","10.1021/acs.energyfuels.4c02772",0,"t_ef24na","NASICON|Sodium-ion|Operando XRD"],
-[2024,"The emerging heteroepitaxial NiSe₂/Nb₂C: a two-in-one bi-functional material architecture for electrocatalytic and supercapattery application","Arunkumar, M., Nasrin, K., <b>Allwyn, N.</b>, Kavinkumar, P., Sivashanmugam, A., Sathish, M.","Advanced Sustainable Systems","8, 2400088","10.1002/adsu.202400088",0,"t_ass24","MXene|NiSe2|Oxygen evolution|Supercapattery"],
-[2023,"Self-sacrificial templated nanoarchitectonics of nitrogen-doped carbon derived from viologen-based covalent triazine polymer: an oxygen reduction electrocatalyst in zinc-air batteries","<b>Allwyn, N.</b>, Ambrose, B., Kathiresan, M., Sathish, M.","ACS Applied Energy Materials","6, 11408-11419","10.1021/acsaem.3c02181",1,"t_aem23","Covalent triazine polymer|N-doped carbon|Oxygen reduction"]];
-const card=p=>`<article class="pc${p[6]?' fa':''}"><div class="tile"><div class="jn">${p[3]}</div>${p[7]?`<div class="im"><img src="${p[7]}.jpg" alt="Graphical abstract" loading="lazy"></div>`:`<div class="im none">${p[3]}</div>`}</div><div><div class="jl"><span>${p[3]}</span><span class="yb">${p[0]}</span>${p[6]?'<span class="fb">First author</span>':''}</div><h3>${p[1]}</h3><p class="au">${p[2]}</p><div class="vo"><i>${p[3]}</i>, ${p[4]}</div><div class="kw">${p[8].split('|').map(k=>`<span>${k}</span>`).join('')}</div><a class="vp" href="https://doi.org/${p[5]}">View paper</a></div></article>`;
+const pubs=({{ site.data.publications | jsonify }}).map(p=>[p.year,p.title,(p.authors||"").replace("Allwyn, N.","<b>Allwyn, N.</b>"),p.journal,p.volume_pages||"",p.doi||"",p.first_author?1:0,p.image||"",(p.keywords||[]).join("|")]);
+const card=p=>`<article class="pc${p[6]?' fa':''}"><div class="tile"><div class="jn">${p[3]}</div>${p[7]?`<div class="im"><img src="${p[7]}" alt="Graphical abstract" loading="lazy"></div>`:`<div class="im none">${p[3]}</div>`}</div><div><div class="jl"><span>${p[3]}</span><span class="yb">${p[0]}</span>${p[6]?'<span class="fb">First author</span>':''}</div><h3>${p[1]}</h3><p class="au">${p[2]}</p><div class="vo"><i>${p[3]}</i>, ${p[4]}</div><div class="kw">${p[8].split('|').map(k=>`<span>${k}</span>`).join('')}</div><a class="vp" href="https://doi.org/${p[5]}">View paper</a></div></article>`;
 const list=document.getElementById('publist');
 if(list){
 const list=document.getElementById('publist'),q=document.getElementById('q');

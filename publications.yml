@@ -1,0 +1,125 @@
+# Publications, newest first. To add a paper, copy one block (from '- year' to the keywords), paste it at the top and change the values.
+# Your name 'Allwyn, N.' is made bold automatically. 'image' is the file name of the graphical abstract (upload it to the images folder, then write images/name.jpg).
+- year: 2026
+  title: Entropy-engineered layered double hydroxide derived high-entropy alloy cathodes for zinc-air batteries under high depth-of-discharge
+  authors: Allwyn, N., Shalom, M. A., Maithreyan, V., Sathish, M.
+  journal: Small
+  volume_pages: 22, e72949
+  doi: 10.1002/smll.72949
+  first_author: true
+  image: t_small26.jpg
+  keywords:
+  - High-entropy alloy
+  - Layered double hydroxide
+  - Zinc-air
+  - High depth of discharge
+- year: 2026
+  title: 'Self-sacrificial copper cluster-catalyzed oxygen reduction: a paradigm shift in zinc-air battery technology'
+  authors: Punniyamoorthy, M., Allwyn, N., Ramamurthy, K., Kathiresan, M., Sathish, M.
+  journal: Batteries and Supercaps
+  volume_pages: 9, e202500588
+  doi: 10.1002/batt.202500588
+  first_author: false
+  image: t_bs26.jpg
+  keywords:
+  - Covalent organic framework
+  - Copper clusters
+  - Oxygen reduction
+- year: 2025
+  title: Ionic-liquid-engineered, interfacial π-π-anchored, cobalt-dispersed and N-, F-, B-doped carbon matrix as an oxygen electrocatalyst for advanced zinc-air batteries
+  authors: Allwyn, N., Chandran, M. K. N., Maithreyan, V., Shalom, M. A., Sathish, M.
+  journal: Journal of Materials Chemistry A
+  volume_pages: 13, 13935-13950
+  doi: 10.1039/D5TA00770D
+  first_author: true
+  image: t_jmca25.jpg
+  keywords:
+  - Ionic liquid
+  - Heteroatom doping
+  - Cobalt
+  - Zinc-air
+- year: 2025
+  title: Engineering Co-Nx active centers via zinc-mediated coordination in hierarchically porous carbon for enhanced oxygen reduction reaction
+  authors: Subramani, P., Kizhisseri, D. R., Allwyn, N., Bhat, S. D., Sathish, M., Unni, S. M.
+  journal: Advanced Sustainable Systems
+  volume_pages: 9, e01134
+  doi: 10.1002/adsu.202501134
+  first_author: false
+  image: t_ass25.jpg
+  keywords:
+  - Co-Nx sites
+  - Porous carbon
+  - Oxygen reduction
+- year: 2025
+  title: 'Synergizing energy storage: copper cobalt oxide integrated nitrogen-doped carbon spheres for advanced zinc-air batteries'
+  authors: Somasundharam, H. P., Allwyn, N., Sathish, M., Senthil Kumar, S. M.
+  journal: ACS Applied Energy Materials
+  volume_pages: 8, 11688-11705
+  doi: 10.1021/acsaem.5c01862
+  first_author: false
+  image: t_aem25.jpg
+  keywords:
+  - Copper cobalt oxide
+  - N-doped carbon spheres
+  - Zinc-air
+- year: 2024
+  title: In-situ nanoarchitectonics of Fe/Co LDH over cobalt-enriched N-doped carbon cookies as facile oxygen redox electrocatalysts for high-rate rechargeable zinc-air batteries
+  authors: Allwyn, N., Gokulnath, S., Sathish, M.
+  journal: ACS Applied Materials and Interfaces
+  volume_pages: 16, 20360-20374
+  doi: 10.1021/acsami.3c19483
+  first_author: true
+  image: t_ami24.jpg
+  keywords:
+  - Layered double hydroxide
+  - MOF-derived carbon
+  - Zinc-air
+- year: 2024
+  title: Unlocking the potential of tailored hollow carbon spheres for high-performance zinc-air batteries
+  authors: Somasundharam, H. P., Allwyn, N., Sathish, M., Senthil Kumar, S. M.
+  journal: Energy and Fuels
+  volume_pages: 38, 23126-23139
+  doi: 10.1021/acs.energyfuels.4c04573
+  first_author: false
+  image: t_ef24hcs.jpg
+  keywords:
+  - Hollow carbon spheres
+  - Oxygen reduction
+  - Zinc-air
+- year: 2024
+  title: Nanoarchitectonic approach to zinc-substituted NaSICON Na₄VMn₁₋ₓZnₓ(PO₄)₃/C as high-rate cathodes for sodium-ion batteries
+  authors: Mukkattu Kuniyil, N. C., Robin, R., Gokulnath, S., Allwyn, N., Sathish, M.
+  journal: Energy and Fuels
+  volume_pages: 38, 17026-17037
+  doi: 10.1021/acs.energyfuels.4c02772
+  first_author: false
+  image: t_ef24na.jpg
+  keywords:
+  - NASICON
+  - Sodium-ion
+  - Operando XRD
+- year: 2024
+  title: 'The emerging heteroepitaxial NiSe₂/Nb₂C: a two-in-one bi-functional material architecture for electrocatalytic and supercapattery application'
+  authors: Arunkumar, M., Nasrin, K., Allwyn, N., Kavinkumar, P., Sivashanmugam, A., Sathish, M.
+  journal: Advanced Sustainable Systems
+  volume_pages: 8, 2400088
+  doi: 10.1002/adsu.202400088
+  first_author: false
+  image: t_ass24.jpg
+  keywords:
+  - MXene
+  - NiSe2
+  - Oxygen evolution
+  - Supercapattery
+- year: 2023
+  title: 'Self-sacrificial templated nanoarchitectonics of nitrogen-doped carbon derived from viologen-based covalent triazine polymer: an oxygen reduction electrocatalyst in zinc-air batteries'
+  authors: Allwyn, N., Ambrose, B., Kathiresan, M., Sathish, M.
+  journal: ACS Applied Energy Materials
+  volume_pages: 6, 11408-11419
+  doi: 10.1021/acsaem.3c02181
+  first_author: true
+  image: t_aem23.jpg
+  keywords:
+  - Covalent triazine polymer
+  - N-doped carbon
+  - Oxygen reduction

@@ -1,0 +1,64 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: news
+    label: Latest news (home page)
+    type: file
+    path: _data/news.yml
+    list: true
+    fields:
+      - { name: date, label: Date, type: string, description: "e.g. April 2027" }
+      - { name: text, label: News, type: text }
+  - name: publications
+    label: Publications
+    type: file
+    path: _data/publications.yml
+    list: true
+    fields:
+      - { name: year, label: Year, type: number }
+      - { name: title, label: Title, type: text }
+      - { name: authors, label: Authors, type: string, description: "Write your name as Allwyn, N. and it is made bold" }
+      - { name: journal, label: Journal, type: string }
+      - { name: volume_pages, label: "Volume, pages", type: string }
+      - { name: doi, label: DOI, type: string, description: "Only the DOI, e.g. 10.1002/smll.72949" }
+      - { name: first_author, label: First author, type: boolean }
+      - { name: image, label: Graphical abstract, type: image }
+      - { name: keywords, label: Keywords, type: string, list: true }
+  - name: talks
+    label: Talks and posters
+    type: file
+    path: _data/talks.yml
+    list: true
+    fields:
+      - { name: year, label: Year, type: number }
+      - { name: type, label: Type, type: select, options: { values: [Oral, Poster, Invited] } }
+      - { name: title, label: Title, type: text }
+      - { name: event, label: Conference and place, type: text }
+      - { name: award, label: Award (leave empty if none), type: string }
+  - name: awards
+    label: Awards and honours
+    type: file
+    path: _data/awards.yml
+    list: true
+    fields:
+      - { name: year, label: Year, type: number }
+      - { name: title, label: Award, type: string }
+      - { name: detail, label: Details, type: text }
+  - name: mentoring
+    label: Mentoring and outreach
+    type: file
+    path: _data/mentoring.yml
+    list: true
+    fields:
+      - { name: label, label: Label, type: string }
+      - { name: text, label: Text, type: text }
+  - name: profile
+    label: Status and summary
+    type: file
+    path: _data/profile.yml
+    fields:
+      - { name: status, label: Current status (About page), type: text }
+      - { name: contact_line, label: Availability line (Home and Contact pages), type: text }
+      - { name: publication_summary, label: Publication summary, type: string }
+      - { name: manuscripts, label: Manuscripts under communication, type: text, list: true }
