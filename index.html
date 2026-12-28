@@ -206,6 +206,7 @@ footer .wrap{padding-block:18px;display:flex;flex-wrap:wrap;gap:8px 20px;justify
 .foot2 a:hover{color:var(--mint)}
 </style>
 <footer class="foot2"><div class="wrap"><span>Nadar Allwyn, CSIR-CECRI, India. Updated {{ site.time | date: "%B %Y" }}.</span><span style="display:flex;flex-wrap:wrap;gap:6px 18px"><a href="index.html">Home</a><a href="about.html">About</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="activities.html">Activities</a><a href="contact.html">Contact</a></span></div></footer>
+<link rel="stylesheet" href="theme.css">
 <script>
 {
 const pubs=({{ site.data.publications | jsonify }}).map(p=>[p.year,p.title,(p.authors||"").replace("Allwyn, N.","<b>Allwyn, N.</b>"),p.journal,p.volume_pages||"",p.doi||"",p.first_author?1:0,p.image||"",(p.keywords||[]).join("|")]);
@@ -228,5 +229,6 @@ for(const b of document.querySelectorAll('.cp')){b.addEventListener('click',asyn
 
 }
 </script>
+<script src="theme.js"></script>
 </body>
 </html>
